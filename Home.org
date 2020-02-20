@@ -1,1 +1,4 @@
 Welcome to the PastaPhase wiki!
+
+The PastaPhase is a Python code written to study the Pasta phase
+influence on shear properties (within QMC model) on Neutron Stars.
